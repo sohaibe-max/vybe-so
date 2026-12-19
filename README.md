@@ -81,11 +81,17 @@ You do not need Spotify developer API keys or environment files. The app reads y
 
 ## Screenshots
 
-![Vybe SO home screen — Now Playing (browser preview with the demo library)](assets/screenshots/home-light.png)
+| Home — Now Playing (light Sage theme) | Home — Now Playing (dark Tahoe Obsidian theme) |
+| --- | --- |
+| ![Home view in the light Sage theme](assets/screenshots/home-light.png) | ![Home view in the dark Tahoe Obsidian theme](assets/screenshots/home-dark.png) |
 
-*Home — Now Playing, captured from the browser preview.*
+| Explore (light theme) | Cinema Mode |
+| --- | --- |
+| ![Explore view with shelves, shortcuts, and favorite artists](assets/screenshots/explore-light.png) | ![Cinema Mode with synced lyrics over the Liquid Water Surface effect](assets/screenshots/cinema-water.png) |
 
-More screenshots (dark theme, Explore, Library, Cinema Mode) are welcome in [`assets/screenshots/`](assets/screenshots/).
+![Cinema Mode with synced lyrics and dark artwork](assets/screenshots/cinema-dark.png)
+
+*Captured from the desktop app with a Spotify account connected.*
 
 ## Tech Stack
 
