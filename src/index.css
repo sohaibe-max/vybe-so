@@ -1,0 +1,278 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  font-family: "Segoe UI Variable", "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+  user-select: none;
+}
+
+/* Soft minimalist scrollbars for warm earthy light glass */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(30, 32, 30, 0.16) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(30, 32, 30, 0.16);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(30, 32, 30, 0.28);
+}
+
+/* Dark mode subtle silver scrollbars */
+.dark * {
+  scrollbar-color: rgba(255, 255, 255, 0.16) transparent;
+}
+
+.dark *::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.dark *::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.cinema-no-scrollbar {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+.cinema-no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+.cinema-no-scrollbar::-webkit-scrollbar-thumb,
+.cinema-no-scrollbar::-webkit-scrollbar-track {
+  display: none !important;
+  background: transparent !important;
+}
+
+/* ============================================================================
+   OPTION 2: TAHOE OBSIDIAN GLASS — Apple macOS Tahoe Dark Liquid Glass Layer
+   Zero layout changes; pure neutral obsidian surfaces + 1px silver specular rims
+   ============================================================================ */
+
+#neon-shell.neon-dark {
+  background-color: rgba(11, 12, 16, 0.80) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  color: #f3f5f9 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.20),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Frosted Sidebar & Footer smoked obsidian glass */
+#neon-shell.neon-dark aside {
+  background-color: rgba(16, 18, 23, 0.72) !important;
+  border-color: rgba(255, 255, 255, 0.09) !important;
+  box-shadow: inset -1px 0 0 rgba(255, 255, 255, 0.06) !important;
+}
+
+#neon-shell.neon-dark footer {
+  background-color: rgba(18, 20, 26, 0.74) !important;
+  border-color: rgba(255, 255, 255, 0.09) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Frosted cards, tables, pills & inputs -> dark obsidian smoked glass with silver specular rim */
+#neon-shell.neon-dark .bg-white\/40,
+#neon-shell.neon-dark .bg-white\/45,
+#neon-shell.neon-dark .bg-white\/48,
+#neon-shell.neon-dark .bg-white\/50,
+#neon-shell.neon-dark .bg-white\/52 {
+  background-color: rgba(24, 27, 34, 0.50) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.11);
+}
+
+#neon-shell.neon-dark .bg-white\/55,
+#neon-shell.neon-dark .bg-white\/58,
+#neon-shell.neon-dark .bg-white\/60,
+#neon-shell.neon-dark .bg-white\/65,
+#neon-shell.neon-dark .bg-white\/68 {
+  background-color: rgba(26, 29, 36, 0.58) !important;
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.36),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+#neon-shell.neon-dark .bg-white\/70,
+#neon-shell.neon-dark .bg-white\/75,
+#neon-shell.neon-dark .bg-white\/80,
+#neon-shell.neon-dark .bg-white\/82,
+#neon-shell.neon-dark .bg-white\/88,
+#neon-shell.neon-dark .bg-white\/90 {
+  background-color: rgba(38, 42, 52, 0.74) !important;
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+#neon-shell.neon-dark .bg-black\/\[0\.04\],
+#neon-shell.neon-dark .bg-black\/\[0\.06\] {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+#neon-shell.neon-dark .bg-\[\#7d9583\]\/18,
+#neon-shell.neon-dark .bg-\[\#7d9583\]\/15 {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Primary silver-tinted dark glass accents (hover circular play badges & waveform) */
+#neon-shell.neon-dark .bg-\[\#47614e\],
+#neon-shell.neon-dark .bg-\[\#4f6956\],
+#neon-shell.neon-dark .bg-\[\#657569\] {
+  background-color: rgba(226, 232, 242, 0.85) !important;
+  color: #111318 !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+
+#neon-shell.neon-dark .bg-\[\#5f7766\] {
+  background-color: rgba(232, 237, 245, 0.92) !important;
+  color: #111318 !important;
+}
+
+#neon-shell.neon-dark .bg-\[\#1e241f\],
+#neon-shell.neon-dark .bg-\[\#2a2e2a\] {
+  background-color: rgba(255, 255, 255, 0.16) !important;
+  color: #ffffff !important;
+}
+
+#neon-shell.neon-dark .bg-\[\#7f867f\],
+#neon-shell.neon-dark .bg-\[\#929991\],
+#neon-shell.neon-dark .bg-\[\#9aa299\] {
+  background-color: rgba(255, 255, 255, 0.24) !important;
+}
+
+/* Specular 1px silver rims & subtle dark dividers */
+#neon-shell.neon-dark .border-white\/60,
+#neon-shell.neon-dark .border-white\/70,
+#neon-shell.neon-dark .border-white\/75,
+#neon-shell.neon-dark .border-white\/80,
+#neon-shell.neon-dark .border-white\/85 {
+  border-color: rgba(255, 255, 255, 0.13) !important;
+}
+
+#neon-shell.neon-dark .border-black\/\[0\.06\],
+#neon-shell.neon-dark .border-black\/\[0\.08\],
+#neon-shell.neon-dark .divide-black\/\[0\.06\] > :not(:last-child),
+#neon-shell.neon-dark .divide-black\/\[0\.05\] > :not(:last-child) {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+#neon-shell.neon-dark .border-\[\#47614e\] {
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+
+/* Hover & focus surfaces in Tahoe Dark Mode */
+#neon-shell.neon-dark .hover\:bg-white:hover,
+#neon-shell.neon-dark .hover\:bg-white\/50:hover,
+#neon-shell.neon-dark .hover\:bg-white\/55:hover,
+#neon-shell.neon-dark .hover\:bg-white\/60:hover,
+#neon-shell.neon-dark .hover\:bg-white\/78:hover,
+#neon-shell.neon-dark .hover\:bg-white\/80:hover,
+#neon-shell.neon-dark .hover\:bg-white\/82:hover,
+#neon-shell.neon-dark .hover\:bg-white\/85:hover,
+#neon-shell.neon-dark .hover\:bg-white\/90:hover,
+#neon-shell.neon-dark .hover\:bg-black\/\[0\.04\]:hover,
+#neon-shell.neon-dark .hover\:bg-black\/\[0\.06\]:hover,
+#neon-shell.neon-dark .hover\:bg-black\/\[0\.12\]:hover {
+  background-color: rgba(255, 255, 255, 0.11) !important;
+}
+
+#neon-shell.neon-dark .focus-within\:bg-white\/80:focus-within {
+  background-color: rgba(34, 38, 48, 0.82) !important;
+}
+
+#neon-shell.neon-dark .focus-within\:border-\[\#768f7d\]\/50:focus-within,
+#neon-shell.neon-dark .focus-within\:border-\[\#6f8977\]:focus-within {
+  border-color: rgba(255, 255, 255, 0.32) !important;
+}
+
+/* High-contrast Apple Tahoe typography hierarchy */
+#neon-shell.neon-dark .text-\[\#1e201e\],
+#neon-shell.neon-dark .text-\[\#373b36\],
+#neon-shell.neon-dark .text-\[\#3b403a\] {
+  color: #f4f6fa !important;
+}
+
+#neon-shell.neon-dark .text-\[\#3f5946\],
+#neon-shell.neon-dark .text-\[\#43614c\],
+#neon-shell.neon-dark .text-\[\#45634d\],
+#neon-shell.neon-dark .text-\[\#47614e\],
+#neon-shell.neon-dark .text-\[\#4e6b56\],
+#neon-shell.neon-dark .text-\[\#5f7766\],
+#neon-shell.neon-dark .text-\[\#697c6f\] {
+  color: #cfd8e4 !important;
+}
+
+#neon-shell.neon-dark .text-\[\#454a44\],
+#neon-shell.neon-dark .text-\[\#4b514a\],
+#neon-shell.neon-dark .text-\[\#4c524b\],
+#neon-shell.neon-dark .text-\[\#4e534d\],
+#neon-shell.neon-dark .text-\[\#4f544e\],
+#neon-shell.neon-dark .text-\[\#545953\],
+#neon-shell.neon-dark .text-\[\#555a54\],
+#neon-shell.neon-dark .text-\[\#565b55\],
+#neon-shell.neon-dark .text-\[\#5a5f59\],
+#neon-shell.neon-dark .text-\[\#5b615b\],
+#neon-shell.neon-dark .text-\[\#5b665d\],
+#neon-shell.neon-dark .text-\[\#5c615b\],
+#neon-shell.neon-dark .text-\[\#5e645d\] {
+  color: rgba(232, 237, 245, 0.78) !important;
+}
+
+#neon-shell.neon-dark .text-\[\#686d66\],
+#neon-shell.neon-dark .text-\[\#6a6f68\],
+#neon-shell.neon-dark .text-\[\#6b7069\],
+#neon-shell.neon-dark .text-\[\#6c716a\],
+#neon-shell.neon-dark .text-\[\#6d726b\],
+#neon-shell.neon-dark .text-\[\#6e736c\],
+#neon-shell.neon-dark .text-\[\#6e746d\],
+#neon-shell.neon-dark .text-\[\#6f746d\],
+#neon-shell.neon-dark .text-\[\#72766f\],
+#neon-shell.neon-dark .text-\[\#757a73\],
+#neon-shell.neon-dark .text-\[\#787d76\],
+#neon-shell.neon-dark .text-\[\#7c8079\],
+#neon-shell.neon-dark .text-\[\#878c85\] {
+  color: rgba(206, 214, 226, 0.58) !important;
+}
+
+#neon-shell.neon-dark .placeholder\:text-\[\#7c8079\]::placeholder {
+  color: rgba(206, 214, 226, 0.44) !important;
+}
+
+#neon-shell.neon-dark .hover\:text-\[\#1e201e\]:hover,
+#neon-shell.neon-dark .hover\:text-\[\#3b5442\]:hover,
+#neon-shell.neon-dark .group:hover .group-hover\:text-\[\#3b5442\] {
+  color: #ffffff !important;
+}
